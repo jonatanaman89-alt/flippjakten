@@ -1,4 +1,4 @@
-// Flippjakten Väst – service worker (genererad av agent/build-public.mjs 2026-11-29T20:55:51.842Z)
+// Flippjakten Väst – service worker (genererad av agent/build-public.mjs 2026-11-29T21:05:19.986Z)
 // Sidan hämtas alltid från nätet först; lyckas det sparas en kopia. Utan nät visas den senast sparade kopian.
 // Ikoner och manifest sparas också, men inget från andra sajter (typsnitt m.m.) cachas.
 // Alla sökvägar räknas från mappen där sw.js ligger, så sajten fungerar både på en egen domän och i en undermapp
